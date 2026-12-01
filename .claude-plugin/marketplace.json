@@ -1,0 +1,11 @@
+{
+  "name": "atlabs-skills",
+  "owner": { "name": "Atlabs" },
+  "plugins": [
+    {
+      "name": "music-storyline-writer",
+      "source": "./plugins/music-storyline-writer",
+      "description": "Turn an idea or rough storyline into a lyric-anchored storyline for Atlabs music videos."
+    }
+  ]
+}

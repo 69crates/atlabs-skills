@@ -1,0 +1,6 @@
+{
+  "name": "music-storyline-writer",
+  "version": "1.0.0",
+  "description": "Turn an idea or rough storyline into a lyric-anchored storyline for Atlabs music videos (kids songs, music videos, religious songs).",
+  "author": { "name": "Atlabs" }
+}
